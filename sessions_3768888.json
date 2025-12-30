@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "000000000000000000001770",
+    "user_id": "0000000000000000000003ed",
+    "login_time": "2025-10-15T19:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "Web",
+    "session_duration_min": 126
+  },
+  {
+    "_id": "000000000000000000001771",
+    "user_id": "0000000000000000000003f0",
+    "login_time": "2025-10-15T23:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 154
+  },
+  {
+    "_id": "000000000000000000001772",
+    "user_id": "0000000000000000000003eb",
+    "login_time": "2025-10-14T13:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "Web",
+    "session_duration_min": 96
+  },
+  {
+    "_id": "000000000000000000001773",
+    "user_id": "0000000000000000000003f2",
+    "login_time": "2025-10-15T19:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 192
+  },
+  {
+    "_id": "000000000000000000001774",
+    "user_id": "0000000000000000000003f0",
+    "login_time": "2025-10-15T05:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 171
+  },
+  {
+    "_id": "000000000000000000001775",
+    "user_id": "0000000000000000000003f2",
+    "login_time": "2025-10-15T06:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 74
+  },
+  {
+    "_id": "000000000000000000001776",
+    "user_id": "0000000000000000000003eb",
+    "login_time": "2025-10-14T12:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 40
+  },
+  {
+    "_id": "000000000000000000001777",
+    "user_id": "0000000000000000000003e9",
+    "login_time": "2025-10-14T22:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 57
+  },
+  {
+    "_id": "000000000000000000001778",
+    "user_id": "0000000000000000000003f1",
+    "login_time": "2025-10-16T00:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "SmartTV",
+    "session_duration_min": 143
+  },
+  {
+    "_id": "000000000000000000001779",
+    "user_id": "0000000000000000000003ec",
+    "login_time": "2025-10-14T10:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "Web",
+    "session_duration_min": 46
+  },
+  {
+    "_id": "00000000000000000000177a",
+    "user_id": "0000000000000000000003f3",
+    "login_time": "2025-10-15T14:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "Mobile",
+    "session_duration_min": 56
+  },
+  {
+    "_id": "00000000000000000000177b",
+    "user_id": "0000000000000000000003f3",
+    "login_time": "2025-10-14T19:23:03Z",
+    "logout_time": "2025-10-16T04:23:03Z",
+    "device_type": "Mobile",
+    "session_duration_min": 56
+  }
+]

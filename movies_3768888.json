@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "0000000000000000000007d0",
+    "title": "Dream Legend",
+    "genre": "Sci-Fi",
+    "release_year": 2011,
+    "duration_min": 89,
+    "director": "Ava Brown",
+    "cast": [
+      "Mia Garcia",
+      "Ava Garcia",
+      "Logan Brown"
+    ],
+    "language": "English"
+  },
+  {
+    "_id": "0000000000000000000007d1",
+    "title": "Legend Chronicles",
+    "genre": "Animation",
+    "release_year": 2025,
+    "duration_min": 155,
+    "director": "Ava Thomas",
+    "cast": [
+      "Logan Brown",
+      "Ava Anderson",
+      "Ethan Thomas"
+    ],
+    "language": "Spanish"
+  },
+  {
+    "_id": "0000000000000000000007d2",
+    "title": "Dream Chronicles",
+    "genre": "Action",
+    "release_year": 2016,
+    "duration_min": 153,
+    "director": "Isabella Smith",
+    "cast": [
+      "Noah Lee",
+      "Noah Lee",
+      "Olivia Taylor"
+    ],
+    "language": "Japanese"
+  },
+  {
+    "_id": "0000000000000000000007d3",
+    "title": "Infinity Dream",
+    "genre": "Animation",
+    "release_year": 2000,
+    "duration_min": 92,
+    "director": "Logan Anderson",
+    "cast": [
+      "Noah Brown",
+      "Olivia Lee",
+      "Lucas Wilson"
+    ],
+    "language": "French"
+  },
+  {
+    "_id": "0000000000000000000007d4",
+    "title": "Last Infinity",
+    "genre": "Romance",
+    "release_year": 2023,
+    "duration_min": 126,
+    "director": "Olivia Anderson",
+    "cast": [
+      "Noah Martinez",
+      "Mason Brown",
+      "Liam Thomas"
+    ],
+    "language": "Spanish"
+  },
+  {
+    "_id": "0000000000000000000007d5",
+    "title": "Journey Last",
+    "genre": "Documentary",
+    "release_year": 2010,
+    "duration_min": 170,
+    "director": "Mia Martinez",
+    "cast": [
+      "Ava Lee",
+      "Emma Wilson",
+      "Lucas Thomas"
+    ],
+    "language": "French"
+  },
+  {
+    "_id": "0000000000000000000007d6",
+    "title": "Legend Secret",
+    "genre": "Horror",
+    "release_year": 2010,
+    "duration_min": 113,
+    "director": "Liam Brown",
+    "cast": [
+      "Sophia Thomas",
+      "Mason Martinez",
+      "Isabella Martinez"
+    ],
+    "language": "Japanese"
+  },
+  {
+    "_id": "0000000000000000000007d7",
+    "title": "Rise Legend",
+    "genre": "Romance",
+    "release_year": 2003,
+    "duration_min": 179,
+    "director": "Mia Lee",
+    "cast": [
+      "Logan Brown",
+      "Sophia Johnson",
+      "Ethan Lee"
+    ],
+    "language": "Korean"
+  },
+  {
+    "_id": "0000000000000000000007d8",
+    "title": "Infinity Empire",
+    "genre": "Comedy",
+    "release_year": 2022,
+    "duration_min": 145,
+    "director": "Mia Johnson",
+    "cast": [
+      "Liam Brown",
+      "Sophia Wilson",
+      "Logan Smith"
+    ],
+    "language": "English"
+  },
+  {
+    "_id": "0000000000000000000007d9",
+    "title": "Chronicles Eclipse",
+    "genre": "Romance",
+    "release_year": 2024,
+    "duration_min": 118,
+    "director": "Noah Garcia",
+    "cast": [
+      "Logan Garcia",
+      "Noah Smith",
+      "Mia Anderson"
+    ],
+    "language": "Japanese"
+  },
+  {
+    "_id": "0000000000000000000007da",
+    "title": "Chronicles Rise",
+    "genre": "Sci-Fi",
+    "release_year": 2017,
+    "duration_min": 114,
+    "director": "Mia Wilson",
+    "cast": [
+      "Noah Garcia",
+      "Mason Smith",
+      "Ethan Smith"
+    ],
+    "language": "Japanese"
+  },
+  {
+    "_id": "0000000000000000000007db",
+    "title": "Quest Chronicles",
+    "genre": "Horror",
+    "release_year": 2017,
+    "duration_min": 99,
+    "director": "Lucas Johnson",
+    "cast": [
+      "Mia Anderson",
+      "Isabella Wilson",
+      "Isabella Smith"
+    ],
+    "language": "English"
+  }
+]

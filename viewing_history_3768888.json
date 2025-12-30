@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "000000000000000000000bb8",
+    "user_id": "0000000000000000000003ec",
+    "movie_id": "0000000000000000000007d1",
+    "timestamp": "2025-09-21T01:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 135,
+    "completion_rate": 89
+  },
+  {
+    "_id": "000000000000000000000bb9",
+    "user_id": "0000000000000000000003ed",
+    "movie_id": "0000000000000000000007d1",
+    "timestamp": "2025-10-08T01:23:03Z",
+    "device": "Laptop",
+    "watch_duration_min": 103,
+    "completion_rate": 86
+  },
+  {
+    "_id": "000000000000000000000bba",
+    "user_id": "0000000000000000000003e8",
+    "movie_id": "0000000000000000000007d2",
+    "timestamp": "2025-09-28T06:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 88,
+    "completion_rate": 34
+  },
+  {
+    "_id": "000000000000000000000bbb",
+    "user_id": "0000000000000000000003ed",
+    "movie_id": "0000000000000000000007d4",
+    "timestamp": "2025-10-08T01:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 10,
+    "completion_rate": 99
+  },
+  {
+    "_id": "000000000000000000000bbc",
+    "user_id": "0000000000000000000003ed",
+    "movie_id": "0000000000000000000007d4",
+    "timestamp": "2025-09-25T20:23:03Z",
+    "device": "SmartTV",
+    "watch_duration_min": 11,
+    "completion_rate": 20
+  },
+  {
+    "_id": "000000000000000000000bbd",
+    "user_id": "0000000000000000000003f3",
+    "movie_id": "0000000000000000000007d4",
+    "timestamp": "2025-10-06T07:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 14,
+    "completion_rate": 41
+  },
+  {
+    "_id": "000000000000000000000bbe",
+    "user_id": "0000000000000000000003f3",
+    "movie_id": "0000000000000000000007d5",
+    "timestamp": "2025-09-17T11:23:03Z",
+    "device": "Laptop",
+    "watch_duration_min": 163,
+    "completion_rate": 65
+  },
+  {
+    "_id": "000000000000000000000bbf",
+    "user_id": "0000000000000000000003f2",
+    "movie_id": "0000000000000000000007d2",
+    "timestamp": "2025-09-19T00:23:03Z",
+    "device": "Mobile",
+    "watch_duration_min": 70,
+    "completion_rate": 53
+  },
+  {
+    "_id": "000000000000000000000bc0",
+    "user_id": "0000000000000000000003e8",
+    "movie_id": "0000000000000000000007da",
+    "timestamp": "2025-09-30T13:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 33,
+    "completion_rate": 45
+  },
+  {
+    "_id": "000000000000000000000bc1",
+    "user_id": "0000000000000000000003eb",
+    "movie_id": "0000000000000000000007d9",
+    "timestamp": "2025-09-21T01:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 103,
+    "completion_rate": 55
+  },
+  {
+    "_id": "000000000000000000000bc2",
+    "user_id": "0000000000000000000003ea",
+    "movie_id": "0000000000000000000007d1",
+    "timestamp": "2025-09-24T20:23:03Z",
+    "device": "Laptop",
+    "watch_duration_min": 71,
+    "completion_rate": 27
+  },
+  {
+    "_id": "000000000000000000000bc3",
+    "user_id": "0000000000000000000003ee",
+    "movie_id": "0000000000000000000007d8",
+    "timestamp": "2025-09-29T00:23:03Z",
+    "device": "Tablet",
+    "watch_duration_min": 65,
+    "completion_rate": 46
+  }
+]
